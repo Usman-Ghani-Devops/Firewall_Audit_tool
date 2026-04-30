@@ -47,7 +47,7 @@ echo "[3] Checking Blocked Ports..."
 
 for port in "${safe_ports[@]}" "${dangerous_ports[@]}"
 do
-    if echo cl"$open_ports" | grep -wq "$port"; then
+    if echo "$open_ports" | grep -wq "$port"; then
         :
     else
         echo "Port $port : BLOCKED"
