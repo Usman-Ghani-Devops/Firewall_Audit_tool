@@ -1,0 +1,12 @@
+Firewall Audit Tool
+
+Real world situation 
+
+Security team wants to verify firewall configuration.
+
+Your script should check 
+
+open ports
+firewall status
+blocked ports 
+dangerous ports
