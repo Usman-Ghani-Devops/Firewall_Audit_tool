@@ -114,6 +114,6 @@ Usman Ghani
 
 ---
 
-## ⭐ Support
+## Support
 
 If this project helped you, consider giving it a star on GitHub.
